@@ -1007,6 +1007,7 @@ body{
 @media (max-width: 768px){
 .footer .copyright{
     font-size: 14px;
+    line-height: 2;
 }
 }
 .footer .copyright span,
