@@ -1004,6 +1004,11 @@ body{
 .footer .copyright{
     margin-top: 60px;
 }
+@media (max-width: 768px){
+.footer .copyright{
+    font-size: 14px;
+}
+}
 .footer .copyright span,
 .footer .copyright b{
     color: var(--main-color);
